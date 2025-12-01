@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0e6d2;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+#gameContainer{
+    position: relative;
+}
+
+#myCanvas {
+    border: 10px solid #8b4513;
+    border-radius: 5px;
+    background-color: #f0e6d2;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.25);
+    transition: box-shadow 0.3s ease;
+}
+
+#myCanvas:hover {
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.35);
+}
+
+#status {
+    margin: 25px 0 15px; /* 上25px，下15px，左右0 */
+    font-size: 22px;
+    font-weight: bold; /* 加粗显示 */
+    color: #8b4513; /* 棕褐色，与棋盘呼应 */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); /* 轻微文字阴影 */
+}
+
+#restartBtn {
+    padding: 12px 35px; /* 内边距，扩大点击区域 */
+    font-size: 18px;
+    background-color: #8b4513; /* 棕褐色背景 */
+    color: white; /* 白色文字，高对比度 */
+    border: none; /* 取消默认边框 */
+    border-radius: 8px; /* 圆角设计 */
+    cursor: pointer; /* 指针光标，提示可交互 */
+    transition: all 0.3s ease; /* 所有属性过渡，平滑变化 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* 外阴影，增强立体 */
+}
+
+/* 按钮hover效果：深色背景、轻微上移、加深阴影 */
+#restartBtn:hover {
+    background-color: #6d3810; /* 更深的棕褐色 */
+    transform: translateY(-2px); /* 上移2px，模拟按压反馈 */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* 加深阴影 */
+}
+
+/* 按钮active效果：恢复原位、阴影变浅，模拟按压回弹 */
+#restartBtn:active {
+    transform: translateY(0); /* 回到原始位置 */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); /* 阴影变浅 */
+}
